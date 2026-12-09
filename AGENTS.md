@@ -1,0 +1,27 @@
+# AGENTS.md — SigmaOS-tree
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- tree(1)-compatible recursive listing: `├──`/`└──`/`│` connectors,
+  `-a` hidden entries, `-d` dirs only, `-L` depth limit, `-f` full paths,
+  `-I`/`-P`/`--exclude-pattern`/`--include` globs (`*`/`?`), `--noreport`,
+  symlink `-> target` display, trailing `N directories, M files` report.
+- Entries sorted directories-first then case-insensitive name.

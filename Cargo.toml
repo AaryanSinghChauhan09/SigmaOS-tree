@@ -1,13 +1,13 @@
 [package]
-name = "sigmaos_tree"
+name = "sigmaos-tree"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: SigmaOS-tree"
+description = "tree(1)-compatible recursive directory listing"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-tree"
 license = "GPL-3.0-or-later"
-keywords = ["sigmaos", "os", "systems"]
+keywords = ["sigmaos", "os", "systems", "tree"]
 categories = ["os"]
 publish = false
 
@@ -16,9 +16,12 @@ name = "sigmaos_tree_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
+[[bin]]
+name = "tree"
+path = "src/main.rs"
+
 [dependencies]
 thiserror = "1.0"
-log = "0.4"
 
 [dev-dependencies]
 pretty_assertions = "1.4"

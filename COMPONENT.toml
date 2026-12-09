@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-tree"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "tree(1)-compatible recursive directory listing"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tree"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Working"
+test_evidence = "9 integration tests over real fixture trees"
+next_milestone = "tree(1) long-listing -l/-s/-h flags"
