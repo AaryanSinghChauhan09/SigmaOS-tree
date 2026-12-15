@@ -132,8 +132,11 @@ fn counts_are_accurate() {
 
 #[test]
 fn missing_path_errors() {
-    let e = tree::render_text(Path::new("/nonexistent-sigmaos-tree-test"), &tree::TreeOptions::default())
-        .unwrap_err();
+    let e = tree::render_text(
+        Path::new("/nonexistent-sigmaos-tree-test"),
+        &tree::TreeOptions::default(),
+    )
+    .unwrap_err();
     assert!(e.to_string().contains("no such file"));
 }
 

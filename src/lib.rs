@@ -235,7 +235,11 @@ pub fn render_text(root: &Path, opts: &TreeOptions) -> ComponentResult<String> {
     if !opts.no_report {
         let dirs = r.dir_count;
         let files = r.file_count;
-        let dword = if dirs == 1 { "directory" } else { "directories" };
+        let dword = if dirs == 1 {
+            "directory"
+        } else {
+            "directories"
+        };
         let fword = if files == 1 { "file" } else { "files" };
         out.push_str(&format!("\n\n{dirs} {dword}, {files} {fword}\n"));
     } else {
