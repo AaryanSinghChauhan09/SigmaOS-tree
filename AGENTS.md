@@ -25,3 +25,7 @@ cargo fmt --check
   `-I`/`-P`/`--exclude-pattern`/`--include` globs (`*`/`?`), `--noreport`,
   symlink `-> target` display, trailing `N directories, M files` report.
 - Entries sorted directories-first then case-insensitive name.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tree-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
