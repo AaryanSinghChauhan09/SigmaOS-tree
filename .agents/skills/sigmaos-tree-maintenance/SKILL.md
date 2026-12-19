@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tree-maintenance
-description: Maintain SigmaOS-tree (system): tree(1)-compatible recursive directory listing
+description: "Maintain SigmaOS-tree (system): tree(1)-compatible recursive directory listing"
 ---
 
 # SigmaOS-tree Maintenance & Parity Skill
