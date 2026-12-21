@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-tree
 - **Description:** tree(1)-compatible recursive directory listing
-- **Implementation:** Rust crate — 2 source file(s), ~363 LOC
+- **Implementation:** Rust — 3 source file(s), ~506 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Working
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
