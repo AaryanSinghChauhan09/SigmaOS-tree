@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~506 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Working
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** tree
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Working`
+- **Next milestone:** tree(1) long-listing -l/-s/-h flags
+- **Test evidence:** 9 integration tests over real fixture trees
+- Declared next milestone: tree(1) long-listing -l/-s/-h flags
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
