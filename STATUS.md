@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tree
+- Provides:  `tree`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
