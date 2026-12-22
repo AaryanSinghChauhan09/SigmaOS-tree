@@ -6,7 +6,7 @@ tree(1)-compatible recursive directory listing
 - **Engine:** tree
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `tree`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
