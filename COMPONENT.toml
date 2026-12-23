@@ -8,7 +8,7 @@ description = "tree(1)-compatible recursive directory listing"
 upstream = []
 
 [contract]
-provides = ["tree"]
+provides = ["sigmaos-tree", "tree"]
 depends_on = []
 
 [maturity]
