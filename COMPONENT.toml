@@ -12,6 +12,6 @@ provides = ["tree"]
 depends_on = []
 
 [maturity]
-status = "Working"
+status = "Implemented"
 test_evidence = "9 integration tests over real fixture trees"
 next_milestone = "tree(1) long-listing -l/-s/-h flags"
