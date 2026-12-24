@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-tree` (`CLI Utilities, Coreutils, Develo
 
 - **Debian Benchmark:** Debian `coreutils` / `util-linux` / `debianutils` POSIX/SUSv4 flag, exit-code, and manpage discipline
 - **Linux Mint Benchmark:** Linux Mint clear human-readable diagnostics, `--help`/`--json` consistency, and safe defaults
-- **Contract:** `provides`: `tree` · `depends_on`: none
+- **Contract:** `provides`: `sigmaos-tree`, `tree` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
 
