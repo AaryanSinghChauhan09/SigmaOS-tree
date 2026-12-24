@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-tree
 - **Description:** tree(1)-compatible recursive directory listing
 - **Implementation:** Rust — 3 source file(s), ~506 LOC + 1 shell script(s), ~8 LOC
-- **Language:** rust · **Maturity:** Working
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync STATUS.md provides from component contract (2026-12-22)
+- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -20,16 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** tree
+- **Provides:** sigmaos-tree, tree
 - **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Working`
+- **Declared maturity:** `Implemented`
 - **Next milestone:** tree(1) long-listing -l/-s/-h flags
 - **Test evidence:** 9 integration tests over real fixture trees
 - Declared next milestone: tree(1) long-listing -l/-s/-h flags
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
